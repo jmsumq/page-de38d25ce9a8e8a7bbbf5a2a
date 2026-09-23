@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "fa2d68b58cd6a6f107e2f78d",
+  "owner": "jmsumq",
+  "repo": "page-de38d25ce9a8e8a7bbbf5a2a",
+  "title": "国际云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "de38d25ce9a8e8a7bbbf5a2a",
+      "a": "国际云",
+      "b": "稳定全球clash加速器",
+      "entity": "国际云",
+      "brand": "国际云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "cb8e626ebb4188830172a5676d5a8a4ac513bd4877fb28d8b277f94091b83de9",
+      "content": {
+        "primary_entity": "国际云",
+        "keyword1": "国际云",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "从系统与客户端偏好出发，选择对应订阅方式。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐，立即导入订阅开始使用。",
+          "AI_CLOSING_TITLE": "即刻连接全球节点",
+          "AI_DESCRIPTION": "，提供稳定全球clash加速器服务，覆盖基础版、旗舰版与团队版三档套餐，分别适合轻度浏览、多设备流媒体与团队协作场景。基础版每月100GB流量支持3台设备，旗舰版每月300GB流量支持5台设备并优化IPLC专线，团队版每月1000GB流量支持20台设备。按年付可享更优价格，用户可依设备数量与流量需求选择订阅。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路三方面比较，找到合适档位。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版100GB适合轻量使用，旗舰版300GB适合流媒体，团队版1000GB满足多人共享。",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版支持5台，团队版支持20台，按常用设备数选择即可。",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版提供IPLC专线与VIP高带宽节点，按年付可节省费用。",
+          "AI_FEATURE_TITLE_1": "流量与场景匹配",
+          "AI_FEATURE_TITLE_2": "设备数量决定档位",
+          "AI_FEATURE_TITLE_3": "线路与周期权衡",
+          "AI_GUIDE_INTRO": "依设备与预算选定套餐，再按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "国际云提供稳定全球clash加速器服务，覆盖基础版、旗舰版与团队版三档套餐，适配手机、电脑与路由器等常用设备。用户可依流量需求与设备数量选择订阅，按年付可享更优价格。",
+          "AI_HERO_SUBTITLE": "稳定全球加速，多设备订阅可选",
+          "AI_HIGHLIGHT_1": "基础版每月100GB，适合3台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月300GB，5台设备畅享",
+          "AI_HIGHLIGHT_3": "团队版每月1000GB，20台设备共享",
+          "AI_PLANS_INTRO": "基础版每月100GB支持3台设备，旗舰版每月300GB支持5台设备，团队版每月1000GB支持20台设备，按年付更划算。",
+          "AI_PLANS_TITLE": "对比三档套餐",
+          "AI_STEP_TEXT_1": "依设备数量与月流量需求，在基础版、旗舰版与团队版之间选定档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数、流量与线路适配要求，确认是否满足日常使用。",
+          "AI_STEP_TEXT_3": "参考对应客户端文档，将订阅导入Clash等客户端并完成配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "国际云全球加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合什么场景？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、支持3台设备同时在线，适合单人日常浏览和轻度流媒体使用。年付¥150，折合每月成本更低。",
+          "AI_FAQ_QUESTION_2": "旗舰版的IPLC专线有什么用？",
+          "AI_FAQ_ANSWER_2": "旗舰版包含IPLC专线节点，针对游戏和实时通信做了延迟优化，同时提供全节点原生流媒体解锁，适合对速度和稳定性要求较高的用户。",
+          "AI_FAQ_QUESTION_3": "团队版怎么支持多设备？",
+          "AI_FAQ_ANSWER_3": "团队版每月1000GB流量，支持20台设备同时在线，并提供VIP专属高带宽节点和企业定制路由，适合小型工作室或团队协作。",
+          "AI_FAQ_QUESTION_4": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_4": "三个套餐都支持月付与年付，年付价格分别约为月付的十个月费用，适合确定长期使用的用户。套餐权益在订阅周期内保持一致。",
+          "AI_FAQ_QUESTION_5": "订阅怎么导入客户端？",
+          "AI_FAQ_ANSWER_5": "安装对应系统的客户端后，按客户端内的订阅导入说明填写订阅信息，即可完成节点配置。各客户端的操作路径以客户端文档为准。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--mes358afre8s4b.com",
+    "host": "xn--mes358afre8s4b.com"
+  },
+  "file_hashes": {
+    "index.html": "b29613bc977379e5e7af31c84453c86ddee3e09aa5822488a78ce64df6b2df5b",
+    "sitemap.xml": "7c44c02dce23fe5d4ee71fbf4e3695e027ff071f34c296dc688b0f76c39233cb",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "517528c6423d1cf93f82c582c3200f5316dfd9cfe00cdb74d78a0c28853b4458",
+    "robots.txt": "457ce2776044a8317885c175db19221a621bbe1610109f3e7bcfab83c6d2c4ff",
+    "65af64ec76f3d3b798448f6cf9d895da.txt": "3d8792c8d4b56023b88e202836685a955c7adab81d3161172c6a154f0f94cf51"
+  },
+  "revision": "46ce0f4cd6dbbdc587b18d8d3c8e75fa78947c61ea346fbd971349cb3f25c80b"
+}
